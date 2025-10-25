@@ -12,3 +12,9 @@ body {
     justify-content: center;
     align-items: center;
 }
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
