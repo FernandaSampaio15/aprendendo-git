@@ -17,4 +17,49 @@ header {
     width: 100%;
     display: flex;
     justify-content: space-between;
+    background-color: rgb(80, 3, 151);
+    height: 7rem;
+}
+
+nav#navegacao-esquerda {
+    display: flex;
+    align-items: center;
+    padding-left: 2rem;
+}
+
+nav#navegacao-esquerda ul{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+nav#navegacao-esquerda ul a {
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 4px;
+    text-decoration-color: rgb(10, 109, 76);
+}
+
+nav#navegacao-esquerda ul a:hover {
+    color: aliceblue;
+    text-decoration-color: aqua;
+}
+
+nav#navegacao-direita {
+    display: flex;
+    gap: 2 rem;
+    padding-right: 2rem;
+}
+
+nav#navegacao-direita img {
+    height: 2rem;
+    width: 2rem;
+}
+
+nav#navegacao-direita input {
+    height: 2rem;
+    border: 1px solid transparent;
+    border-radius: 5px;
 }
