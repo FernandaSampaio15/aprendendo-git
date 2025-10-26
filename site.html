@@ -23,9 +23,123 @@
     </header>
 
     <main>
+        <div id="conteiner-titulo">
+            <h1>Cógidos do Git</h1>
+        </div>
         <section id="basico">
+            <h2>Comandos Básicos</h2>
+            <section id="lista-basicos">
+                <dl>
+                    <dt>git init [nome do diretório]</dt>
+                    <dd>Cria o repositório</dd>
+                </dl>
+                <dl>
+                    <dt>git add [nome do arquivo]</dt>
+                    <dd>Prepara ele para o commit</dd>
+                </dl>
+                <dl>
+                    <dt>git commit -m""</dt>
+                    <dd>Manda os arquivos pro histórico</dd>
+                </dl>
+                <dl>
+                    <dt>git log</dt>
+                    <dd>Mostra a lista cronológica do histórico de commit</dd>
+                </dl>
+                <dl>
+                    <dt>git status</dt>
+                    <dd>Mostra informações sobre modificações e o estado de preparação de arquivos da branch</dd>
+                </dl>
+                <dl>
+                    <dt>git diff</dt>
+                    <dd>Mostra o que foi alterado (modificação na ramificação)</dd>
+                </dl>
+                <dl>
+                    <dt>git mv [nome antigo] [nome novo]</dt>
+                    <dd>Muda o nome do arquivo</dd>
+                </dl>
+                <dl>
+                    <dt>git rm</dt>
+                    <dd>Remove o arquivo do diretório e o prepara para a remoção no próximo commit</dd>
+                </dl>
+                <dl>
+                    <dt>git reset</dt>
+                    <dd>Desfaz alterações, reescreve o histórico da branch (Cuidado)</dd>
+                </dl>
+                <dl>
+                    <dt>git restore</dt>
+                    <dd>Restaura arquivo para um estado anterior, sem alterar o histórico (+ recomendado)</dd>
+                </dl>
+                <dl>
+                    <dt>git clean</dt>
+                    <dd>Remove os arquivos não rastreados do seu diretório de trabalho</dd>
+                </dl>
+            </section>
+        </section>
 
+        <section id="ramificacoes">
+            <div id="conteiner-titulo-ramificacoes">
+                <h2>Ramificações</h2>
+                <p>As branchs emergem de um commit específicos pegando todas as características dele e depois quando faz o merge volta tudo como um commit.</p>
+            </div>
+
+            <section id="lista-ramificacoes">
+                <dl>
+                    <dt>git branch [nome da branch]</dt>
+                    <dd>Cria uma ramificação</dd>
+                </dl>
+                <dl>
+                    <dt>git branch</dt>
+                    <dd>Lista as ramificações</dd>
+                </dl>
+                <dl>
+                    <dt>git checkout [nome da branch]</dt>
+                    <dd>Alterna entre as ramificações</dd>
+                </dl>
+                <dl>
+                    <dt>git merge [nome da branch]</dt>
+                    <dd>Mescla uma linha do tempo na outra (é bom você estar na branch para onde as mudanças estão indo)</dd>
+                </dl>
+                <dl>
+                    <dt>git branch -D [nome da branch]</dt>
+                    <dd>Apaga linha do tempo</dd>
+                </dl>
+            </section>
+        </section>
+
+        <section id="remoto">
+            <div id="conteiner-titulo-remoto">
+                <h2>Remoto</h2>
+            </div>
+            <section id="lista-remoto">
+                <dl>
+                    <dt>git remote add origin [nome] [url]</dt>
+                    <dd>Adiciona um novo repositório remoto</dd>
+                </dl>
+                <dl>
+                    <dt>git push origin [master]</dt>
+                    <dd>Envia os commits do local pro remoto</dd>
+                </dl>
+                <dl>
+                    <dt>git pull origin [master]</dt>
+                    <dd>Obtém e integra as alterações do remoto no local</dd>
+                </dl>
+                <dl>
+                    <dt>git fetch [nome remoto]</dt>
+                    <dd>Pega os commits do remoto sem mesclar automaticamente com o local (Apenas sincronizar)</dd>
+                </dl>
+                <dl>
+                    <dt>git clone [url do remoto]</dt>
+                    <dd>Clona um repositório do remoto (Não precisa add e fazer o pull se quiser um repositório igual no caso / Nem dar git init)</dd>
+                </dl>
+                <dl>
+                    <dt>git remote</dt>
+                    <dd>Lista repositório remoto</dd>
+                </dl>
+            </section>
         </section>
     </main>
+    <footer>
+        <p>Todos os direito reservados &copy; | Finn Sampaio 2025</p>
+    </footer>
 </body>
 </html>
