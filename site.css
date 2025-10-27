@@ -17,7 +17,7 @@ header {
     width: 100%;
     display: flex;
     justify-content: space-between;
-    background-color: rgb(80, 3, 151);
+    background-color: rgba(70, 5, 131, 0.877);
     height: 7rem;
 }
 
@@ -34,12 +34,13 @@ nav#navegacao-esquerda ul{
 }
 
 nav#navegacao-esquerda ul a {
-    color: black;
+    color: rgb(38, 159, 180);
     font-size: 20px;
     font-weight: bold;
     text-decoration-thickness: 3px;
     text-underline-offset: 4px;
     text-decoration-color: rgb(10, 109, 76);
+    text-shadow: 2px 1px 1px black;
 }
 
 nav#navegacao-esquerda ul a:hover {
@@ -49,8 +50,9 @@ nav#navegacao-esquerda ul a:hover {
 
 nav#navegacao-direita {
     display: flex;
-    gap: 2 rem;
+    gap: 1rem;
     padding-right: 2rem;
+    align-items: center;
 }
 
 nav#navegacao-direita img {
@@ -60,6 +62,170 @@ nav#navegacao-direita img {
 
 nav#navegacao-direita input {
     height: 2rem;
-    border: 1px solid transparent;
+    border: 1px solid black;
     border-radius: 5px;
+    box-shadow: 2px 2px 2px 2px;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    width: 100%;
+    background-color: gray;
+}
+
+div#conteiner-titulo h1{
+    color: blueviolet;
+    font-size: 5rem;
+    text-shadow: 2px 1px 2px rgb(113, 4, 255);
+}
+
+/*BASICO*/
+
+section#basico {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 4px solid violet;
+    width: 100%;
+
+}
+
+section#basico h2 {
+    font-size: 3rem;
+    color: aliceblue;
+    text-align: center;
+    text-decoration-line: underline;
+    text-underline-offset: 7px;
+}
+
+section#lista-basicos{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0rem 0rem 1rem 1.5rem;
+}
+
+section#lista-basicos dl {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+section#lista-basicos dt {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(118, 30, 158);
+}
+
+section#lista-basicos dd {
+    color: white;
+}
+
+/*RAMIFICACOES*/    
+
+section#ramificacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 4px solid violet;
+    width: 100%;
+}
+
+section#ramificacoes h2 {
+    font-size: 3rem;
+    color: aliceblue;
+    text-align: center;
+    text-decoration-line: underline;
+    text-underline-offset: 7px;
+}
+
+section#ramificacoes p {
+    text-align: center;
+    padding-top: 1rem;
+    text-decoration-line: underline;
+}
+
+section#lista-ramificacoes{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0rem 0rem 1rem 1.5rem;
+}
+
+section#lista-ramificacoes dl {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+section#lista-ramificacoes dt {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(118, 30, 158);
+}
+
+section#lista-ramificacoes dd {
+    color: white;
+}
+
+/*REMOTO*/
+
+section#remoto {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border:4px solid violet;
+    width: 100%;
+
+}
+
+section#remoto h2 {
+    font-size: 3rem;
+    color: aliceblue;
+    text-align: center;
+    text-decoration-line: underline;
+    text-underline-offset: 7px;
+}
+
+section#remoto{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0rem 0rem 1rem 1.5rem;
+}
+
+section#remoto dl {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+section#remoto dt {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: rgb(118, 30, 158);
+}
+
+section#remoto dd {
+    color: white;
+}
+
+/*RODAPE*/
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(48, 26, 68);
+    width: 100%;
+    height: 6rem;
+}
+
+footer p {
+    color: rgb(130, 134, 138);
+    font-weight: 100;
 }
